@@ -1,0 +1,56 @@
+/* ===== Base styles shared by every page ===== */
+:root{--cream:#fffdf8;--sand:#ede4d6;--brown:#2f241f;--tan:#a07f5a;--text:#3b2f2a;--muted:#7a6a5e;--line:#e2d8c9}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font:16px/1.6 "Segoe UI",Arial,sans-serif;background:var(--cream);color:var(--text)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.logo{font-family:Georgia,"Times New Roman",serif;line-height:1.15;color:var(--brown)}
+h1{font-size:2.6rem}h2{font-size:2rem;margin-bottom:12px}h3{font-size:1.15rem}
+p{margin-bottom:10px}
+.container{width:min(1100px,92%);margin:0 auto}
+section{padding:56px 0}
+.section-label{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tan);margin-bottom:6px}
+.muted{color:var(--muted)}
+/* header */
+.topbar{background:#1f1713;color:#d9c9b4;font-size:.8rem;text-align:center;padding:6px 10px}
+.site-header{background:var(--brown);color:#fff;position:sticky;top:0;z-index:20}
+.site-header .container{display:flex;align-items:center;gap:24px;padding:14px 0}
+.site-header .logo{color:#fff;font-size:1.4rem;margin-right:auto}
+#nav{display:flex;gap:20px;font-size:.92rem}
+#nav a:hover,#nav a.active{color:#d6b88f}
+.bag{background:var(--tan);padding:6px 14px;border-radius:20px;font-size:.9rem;white-space:nowrap}
+#menu-toggle{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
+/* buttons */
+.btn{display:inline-block;background:var(--tan);color:#fff;padding:10px 22px;border-radius:24px;border:1px solid var(--tan);cursor:pointer;font:inherit;font-size:.95rem}
+.btn:hover{background:#8a6a47}
+.btn.outline{background:transparent;color:inherit;border-color:currentColor}
+.btn.small{padding:6px 14px;font-size:.85rem}
+/* cards, grid */
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;box-shadow:0 4px 14px rgba(47,36,31,.06)}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(3,1fr)}
+.page-title{background:var(--sand);padding:34px 0}
+.crumbs{color:var(--muted);font-size:.85rem;display:block;margin-bottom:8px}
+.band{background:var(--sand)}
+.dark{background:var(--brown);color:#e8dccb}.dark h2{color:#fff}
+/* forms */
+label,legend{display:block;font-size:.9rem;margin:12px 0 4px}
+input,textarea,select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;color:var(--text)}
+input[type=radio],input[type=checkbox]{width:auto}
+textarea{min-height:110px;resize:vertical}
+fieldset{border:0}
+.error{display:block;color:#b3261e;font-size:.8rem;margin-top:3px}
+.form-msg{color:#2e7d32;margin-top:10px}
+.form-card{max-width:440px;margin:50px auto}
+/* FAQ accordion */
+.faq button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:14px 0;font:inherit;font-weight:600;display:flex;justify-content:space-between;gap:10px;cursor:pointer;color:var(--brown)}
+.faq p{display:none;padding:10px 0;color:var(--muted)}
+.faq button.open + p{display:block}
+.faq button.open span{transform:rotate(45deg)}
+/* footer */
+.site-footer{background:var(--brown);color:#d9c9b4;padding:44px 0 24px;font-size:.9rem}
+.site-footer h3,.site-footer .logo{color:#fff;margin-bottom:8px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 2fr;gap:30px}
+.site-footer a{display:block}.site-footer a:hover{color:#fff}
+.site-footer p{margin-bottom:6px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--brown);color:#fff;padding:10px 20px;border-radius:24px;z-index:50}
