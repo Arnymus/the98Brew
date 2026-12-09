@@ -1,31 +1,74 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact & visit | The 98 Brew</title>
-<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/home.css"><link rel="stylesheet" href="css/menu.css"><link rel="stylesheet" href="css/responsive.css">
-</head><body>
-<div id="site-header"></div>
-<main>
-<section class="page-title"><div class="container"><span class="crumbs">Home / Contact &amp; visit</span><p class="section-label">The 98 Brew</p><h1>Contact &amp; visit</h1></div></section>
-<section><div class="container contact-grid">
-  <form class="card" data-validate data-store="contact" data-success="Thanks! Your message has been sent." novalidate>
-    <h2>Send a message</h2>
-    <label for="c-name">Name</label><input id="c-name" required>
-    <label for="c-email">Email</label><input type="email" id="c-email" required>
-    <label for="c-phone">Phone (optional)</label><input type="tel" id="c-phone">
-    <label for="c-subject">Subject</label><input id="c-subject" required>
-    <label for="c-msg">Message</label><textarea id="c-msg" required></textarea><br>
-    <button class="btn" type="submit">Send message</button><p class="form-msg" role="status"></p>
-  </form>
-  <div>
-    <div class="card"><p class="section-label">Connect with us</p><h2>Message The 98 Brew</h2><p class="muted">For café updates and direct inquiries, use our official social pages.</p>
-      <a class="btn small" href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a> <a class="btn small outline" href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a></div><br>
-    <div class="card"><h2>Visit The 98 Brew</h2><p>35 San Bernardo, Pasig, 1601 Metro Manila</p>
-      <p class="muted" data-content="hours">Monday–Friday: 4:00 PM–12:00 midnight<br>Saturday–Sunday: 4:00 PM–1:00 AM</p>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=35+San+Bernardo+Pasig+1601+Metro+Manila" target="_blank" rel="noopener">Get Directions</a></div>
-  </div></div></section>
-<section class="band"><div class="container"><h2>Frequently asked questions</h2><div class="faq" id="faq"></div></div></section>
-</main>
-<div id="site-footer"></div>
-<script src="js/store.js"></script><script src="js/auth.js"></script><script src="js/script.js"></script>
-<script src="js/content.js"></script>
-</body></html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact & visit | The 98 Brew</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+  <div id="site-header"></div>
+  <main class="flex-grow-1">
+    <div class="container py-2"><span class="text-muted-custom small"><a href="index.html" class="text-muted-custom">Home</a> / Contact &amp; visit</span></div>
+    <section class="bg-sand py-5">
+      <div class="container">
+        <p class="section-label">The 98 Brew</p>
+        <h1 class="display-5 fw-bold mb-0">Contact &amp; visit</h1>
+      </div>
+    </section>
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-12 col-lg-6">
+            <form class="brew-card p-4 p-md-5" data-validate data-store="contact" data-success="Thanks! Your message has been sent." novalidate>
+              <h2 class="fw-bold mb-3">Send a message</h2>
+              <div class="mb-3"><label for="c-name" class="form-label small fw-semibold">Name</label><input type="text" class="form-control" id="c-name" required></div>
+              <div class="mb-3"><label for="c-email" class="form-label small fw-semibold">Email</label><input type="email" class="form-control" id="c-email" required></div>
+              <div class="mb-3"><label for="c-phone" class="form-label small fw-semibold">Phone (optional)</label><input type="tel" class="form-control" id="c-phone"></div>
+              <div class="mb-3"><label for="c-subject" class="form-label small fw-semibold">Subject</label><input type="text" class="form-control" id="c-subject" required></div>
+              <div class="mb-4"><label for="c-msg" class="form-label small fw-semibold">Message</label><textarea class="form-control" id="c-msg" rows="4" required></textarea></div>
+              <button class="btn btn-brew" type="submit">Send message</button>
+              <p class="form-msg small mt-2 mb-0" role="status"></p>
+            </form>
+          </div>
+          <div class="col-12 col-lg-6 pt-lg-3">
+            <p class="section-label">Connect with us</p>
+            <h2 class="display-6 fw-bold mb-2">Message The 98 Brew</h2>
+            <p class="text-muted-custom small mb-3">For café updates and direct inquiries, use our official social pages.</p>
+            <div class="d-flex gap-2 mb-4">
+              <a class="btn btn-brew-outline text-brown btn-sm px-4" href="https://www.facebook.com/the98brew" target="_blank" rel="noopener">Facebook</a>
+              <a class="btn btn-brew-outline text-brown btn-sm px-4" href="https://www.instagram.com/the98brew" target="_blank" rel="noopener">Instagram</a>
+            </div>
+            <div class="brew-card overflow-hidden">
+              <div class="row g-0">
+                <div class="col-7 map-placeholder"><iframe class="map-frame" src="https://www.google.com/maps?q=35+San+Bernardo,+Pasig,+1601+Metro+Manila&amp;output=embed" title="Map of The 98 Brew, 35 San Bernardo, Pasig" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+                <div class="col-5 p-3 p-md-4 d-flex flex-column justify-content-center">
+                  <p class="section-label mb-1">35 San Bernardo, Pasig</p>
+                  <h3 class="h5 fw-bold mb-2">Visit The 98 Brew</h3>
+                  <p class="text-muted-custom small mb-3">1601 Metro Manila</p>
+                  <div><a class="btn btn-brew btn-sm px-3" href="https://www.google.com/maps/search/?api=1&query=35+San+Bernardo+Pasig+1601+Metro+Manila" target="_blank" rel="noopener">Get Directions</a></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-sand py-5">
+      <div class="container" style="max-width: 720px;">
+        <h2 class="display-6 fw-bold mb-4">Frequently asked questions</h2>
+        <div class="accordion accordion-flush" id="faq"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
