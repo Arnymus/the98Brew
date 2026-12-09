@@ -1,37 +1,182 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About us | The 98 Brew</title>
-<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/home.css"><link rel="stylesheet" href="css/menu.css"><link rel="stylesheet" href="css/responsive.css">
-</head><body>
-<div id="site-header"></div>
-<main>
-<section class="page-title"><div class="container"><span class="crumbs">Home / About us</span><p class="section-label">The 98 Brew</p><h1>About us</h1></div></section>
-<section><div class="container two-col">
-  <div><p class="section-label">The story behind 98</p><h2>A passion for coffee became a neighborhood gathering place.</h2>
-  <p data-content="about">The owner of The 98 Brew was born in 1998. After graduating, her first job was as a barista at Starbucks, where she discovered her passion for coffee. That experience inspired her to open The 98 Brew and create a place of her own for the community.</p></div>
-  <img src="images/drinks/hero.svg" alt="Coffee at The 98 Brew" style="border-radius:16px">
-</div></section>
-<section class="band"><div class="container two-col">
-  <div class="card"><p class="section-label">Our Mission</p><h2>Connection over coffee.</h2><p data-content="mission">To foster closeness and connection among people, as a gathering place during both happy moments and times of misunderstanding or conflict, to build meaningful relationships.</p></div>
-  <div class="card"><p class="section-label">The atmosphere</p><h2>Warm, cozy, and part of the community.</h2><p data-content="vision">The café is a cozy lounge with yellow-toned lighting where people can study, socialize, or unwind. It sits in the middle of a basketball court near schools, with a view of children playing outside.</p></div>
-</div></section>
-<section><div class="container"><p class="section-label">Our customers</p><h2>A place for the neighborhood.</h2>
-  <p class="muted" data-content="audience">Students, office workers, and parents from the surrounding community.</p>
-  <div class="grid">
-    <article class="card"><h3>Students</h3><p class="muted">A comfortable place to study, meet, and take a break near school.</p></article>
-    <article class="card"><h3>Office workers</h3><p class="muted">An afternoon or late-night stop for coffee and conversation.</p></article>
-    <article class="card"><h3>Parents</h3><p class="muted">A community café beside the basketball court where families gather.</p></article>
-  </div></div></section>
-<section class="band"><div class="container"><p class="section-label">The people behind the café</p><h2>Meet the Team</h2>
-  <div class="grid">
-    <div class="card person"><div class="ph">Photo</div><h3>Owner Name</h3><p class="muted">Owner</p></div>
-    <div class="card person"><div class="ph">Photo</div><h3>Barista Name</h3><p class="muted">Barista</p></div>
-    <div class="card person"><div class="ph">Photo</div><h3>Barista Name</h3><p class="muted">Barista</p></div>
-  </div></div></section>
-<section class="dark"><div class="container news"><div><h2>Visit The 98 Brew</h2><p>35 San Bernardo, Pasig, 1601 Metro Manila</p></div>
-  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=35+San+Bernardo+Pasig+1601+Metro+Manila" target="_blank" rel="noopener">Get Directions</a></div></section>
-</main>
-<div id="site-footer"></div>
-<script src="js/store.js"></script><script src="js/auth.js"></script><script src="js/script.js"></script>
-<script src="js/content.js"></script>
-</body></html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About us | The 98 Brew</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+  <div id="site-header"></div>
+  <main class="flex-grow-1">
+    <div class="container py-2"><span class="text-muted-custom small"><a href="index.html" class="text-muted-custom">Home</a> / About us</span></div>
+    <section class="bg-sand py-5">
+      <div class="container">
+        <p class="section-label">The 98 Brew</p>
+        <h1 class="display-5 fw-bold mb-0">About us</h1>
+      </div>
+    </section>
+    <section class="py-5">
+      <div class="container py-2">
+        <div class="row align-items-center g-5">
+          <div class="col-12 col-lg-6">
+            <p class="section-label">The story behind 98</p>
+            <h2 class="display-6 fw-bold mb-3">A passion for coffee became a neighborhood gathering place.</h2>
+            <p class="text-muted-custom mb-0" data-content="about"></p>
+          </div>
+          <div class="col-12 col-lg-6"><img src="images/about-story.jpg" alt="The 98 Brew mirror sign and flowers" class="img-fluid rounded-4 w-100" style="aspect-ratio: 1/1; object-fit: cover;"></div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-sand py-5">
+      <div class="container py-2">
+        <div class="row g-4">
+          <div class="col-12 col-md-6">
+            <div class="brew-card p-4 p-md-5 h-100">
+              <p class="section-label">Our Mission</p>
+              <h2 class="h2 fw-bold mb-3">Connection over coffee.</h2>
+              <p class="text-muted-custom mb-0" data-content="mission"></p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="brew-card p-4 p-md-5 h-100">
+              <p class="section-label">The atmosphere</p>
+              <h2 class="h2 fw-bold mb-3">Warm, cozy, and part of the community.</h2>
+              <p class="text-muted-custom mb-0" data-content="vision"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-5">
+      <div class="container py-2">
+        <p class="section-label">Our values</p>
+        <h2 class="display-6 fw-bold mb-4">What we stand for.</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+          <div class="col">
+            <div class="brew-card p-4 h-100">
+              <small class="text-tan fw-semibold d-block mb-1">01</small>
+              <h3 class="h5 fw-bold mb-2">Connection</h3>
+              <p class="text-muted-custom small mb-0">We bring people closer, whether they are celebrating good news or talking things through.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="brew-card p-4 h-100">
+              <small class="text-tan fw-semibold d-block mb-1">02</small>
+              <h3 class="h5 fw-bold mb-2">Comfort</h3>
+              <p class="text-muted-custom small mb-0">A warm, cozy lounge where everyone can study, socialize, or simply unwind.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="brew-card p-4 h-100">
+              <small class="text-tan fw-semibold d-block mb-1">03</small>
+              <h3 class="h5 fw-bold mb-2">Community</h3>
+              <p class="text-muted-custom small mb-0">Rooted in San Bernardo, we are proud to serve the students, workers, and families around us.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="brew-card p-4 h-100">
+              <small class="text-tan fw-semibold d-block mb-1">04</small>
+              <h3 class="h5 fw-bold mb-2">Quality</h3>
+              <p class="text-muted-custom small mb-0">Every drink and snack is made with care, the way our owner learned behind the bar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-5 border-top">
+      <div class="container py-2">
+        <p class="section-label">Our customers</p>
+        <h2 class="display-6 fw-bold mb-4">A place for the neighborhood.</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="border-top pt-3">
+              <h3 class="h5 fw-bold">Students</h3>
+              <p class="text-muted-custom small mb-0">A comfortable place to study, meet, and take a break near school.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="border-top pt-3">
+              <h3 class="h5 fw-bold">Office workers</h3>
+              <p class="text-muted-custom small mb-0">An afternoon or late-night stop for coffee and conversation.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="border-top pt-3">
+              <h3 class="h5 fw-bold">Parents</h3>
+              <p class="text-muted-custom small mb-0">A community café beside the basketball court where families gather.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-sand py-5">
+      <div class="container py-2">
+        <p class="section-label">The people behind the café</p>
+        <h2 class="display-6 fw-bold mb-4">Meet the Team</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+          <div class="col">
+            <div class="brew-card overflow-hidden text-center h-100">
+              <img src="images/team/arriane-daradal.jpg" alt="Arriane Daradal, Owner of The 98 Brew" class="team-img" loading="lazy">
+              <div class="p-3">
+                <h3 class="h6 fw-bold mb-1">Arriane Daradal</h3>
+                <p class="text-muted-custom small mb-0">Owner</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="brew-card overflow-hidden text-center h-100">
+              <img src="images/team/john-dave.jpg" alt="John Dave, Barista of The 98 Brew" class="team-img" loading="lazy">
+              <div class="p-3">
+                <h3 class="h6 fw-bold mb-1">John Dave</h3>
+                <p class="text-muted-custom small mb-0">Barista</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="brew-card overflow-hidden text-center h-100">
+              <img src="images/team/jamyla.jpg" alt="Jamyla, Barista of The 98 Brew" class="team-img" loading="lazy">
+              <div class="p-3">
+                <h3 class="h6 fw-bold mb-1">Jamyla</h3>
+                <p class="text-muted-custom small mb-0">Barista</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="brew-card overflow-hidden text-center h-100">
+              <img src="images/team/charlize.jpg" alt="Charlize, Barista of The 98 Brew" class="team-img" loading="lazy">
+              <div class="p-3">
+                <h3 class="h6 fw-bold mb-1">Charlize</h3>
+                <p class="text-muted-custom small mb-0">Barista</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-brown text-cream-muted py-5">
+      <div class="container">
+        <div class="row align-items-center justify-content-between g-4">
+          <div class="col-12 col-lg-6">
+            <h2 class="display-6 text-white fw-bold mb-2">Visit The 98 Brew</h2>
+            <p class="small mb-2">35 San Bernardo, Pasig, 1601 Metro Manila</p>
+            <p class="small mb-0" data-content="hours"></p>
+          </div>
+          <div class="col-12 col-lg-5 text-lg-end">
+            <a class="btn btn-brew w-100" style="max-width: 340px;" href="https://www.google.com/maps/search/?api=1&query=35+San+Bernardo+Pasig+1601+Metro+Manila" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
